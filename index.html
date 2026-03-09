@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Jeel's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#prj">Projects</a></li>
+                    <li><a href="#content">Contact US</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main id="home">
+        <section class="leftsection">
+            <div class="text">
+                <h1>Hi,I'm Jeel</h1>
+                <div>I build interactive websites with</div>
+                <div></div>
+                <span id="element"></span>
+                <a href="Jeel_Resume.pdf"><button class="btndow"><i class="fa-solid fa-download"></i>Download
+                        Resume</button></a>
+            </div>
+        </section>
+        <section class="rigthsection">
+            <div class="box">
+                <img src="image1.png.png" class="img" alt="">
+            </div>
+        </section>
+    </main>
+    <hr>
+    <section class="about" id="about">
+
+        <h1>About Me</h1>
+        <hr class="sec">
+        <p>I am a passionate web developer focused on creating interactive and user-friendly websites. I enjoy turning
+            ideas into functional web applications using HTML, CSS, JavaScript, and Python. With a strong interest in
+            continuous learning, I strive to improve my coding skills and deliver high-quality projects.</p>
+        <div class="allicon">
+            <i class="fa-brands fa-html5 about-icon"></i>
+            <i class="fa-brands fa-css3-alt about-icon"></i>
+            <i class="fa-brands fa-github about-icon"></i>
+            <i class="fa-brands fa-js about-icon"></i>
+        </div>
+
+    </section>
+    <section class="project">
+        <h1>Projects</h1>
+        <hr class="sec">
+        <div class="allpjc" id="prj">
+            <div class="box">
+                <img src="todo.png.png" class="img" alt="">
+                <div class="prjtext">
+                    <h2>ToDoList-App</h2>
+                    <p>A simple Todo App to add, delete,and manage tasks using JavaScript and localStorage.</p>
+                    <a href="https://jeel-009.github.io/Todo-app/"><button class="todobtn">Live Demo</button></a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="cal.png.png" class="img" alt="">
+                <div class="prjtext">
+                    <h2>Calculator</h2>
+                    <p>A simple web-based calculator built with HTML, CSS, and JavaScript. Supports basic arithmetic: addition (+), subtraction (-), multiplication (*), and division (/). Includes AC (clear) button and handles divide by zero errors.</p>
+                    <a href="https://jeel-009.github.io/Calculator/"><button class="todobtn">Live Demo</button></a>
+            </div>
+            </div>
+        </div>
+    </section>
+<footer id="content">
+    <h1>Contact ME</h1>
+    <p>If you have any questions, project ideas, or collaboration opportunities, feel free to reach out. I’m always open to discussing new projects and helping you with web development. Just drop a message and I’ll get back to you as soon as possible!</p>
+    <hr class="sec">
+    <div class="section">
+      <div class="text">
+        <h1>Let's Get</h1>
+        <h1>In touch:</h1>
+      
+        <p>View all my projects on GitHub <i style="color: white;" class="fa-brands fa-github about-icon"></i></p>
+        <p>jeelmalani12@gmail.com</p>
+      </div>
+    </div>
+
+</footer>
+    <script>
+        var typed = new Typed('#element', {
+            strings: [' HTML,CSS,Javascript'],
+            typeSpeed: 50,
+            showCursor: false,
+        });
+    </script>
+</body>
+
+</html>

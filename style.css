@@ -1,0 +1,310 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1e1e2f;
+    color: white;
+}
+
+header {
+   margin: 0;
+   padding: 0;
+   position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(44, 36, 36);
+    
+}
+
+nav .left {
+    font-size: 1.5rem;
+    color: rgb(243, 243, 248);
+}
+
+nav div ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style-type: none;
+    margin: 15px 20px;
+    font-size: 1.1rem;
+}
+
+nav ul li:hover {
+    font-size: 1.2rem;
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+main {
+    display: flex;
+    /* border: 1px solid red; */
+    height: 80vh;
+    width: 90vw;
+      margin: 0 auto;
+}
+
+section {
+    /* border: 2px solid blue; */
+    margin: 0 10px;
+}
+
+main .leftsection {
+    width: 50%;
+}
+
+main .leftsection .text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    height: 100%;
+}
+
+main .leftsection .text h1 {
+    color: rgb(98, 98, 157);
+    font-size: 3rem;
+}
+
+main .leftsection .text div {
+    font-size: 1.5rem;
+
+}
+
+.leftsection .text span {
+    font-size: 2rem;
+    margin: 10px 0;
+    color: rgb(136, 136, 225);
+}
+
+main .rigthsection {
+    width: 50%;
+}
+
+main .rigthsection .img {
+    width: 90%;
+
+}
+
+.leftsection .btndow {
+    padding: 8px;
+    background-color: rgb(121, 97, 144);
+}
+
+.fa-solid {
+    margin-right: 3px;
+}
+
+hr {
+    border: 1px solid gray;
+    width: 90%;
+    margin: auto;
+}
+
+.about {
+
+    /* border: 2px solid red; */
+    width: 80%;
+    height: 55vh;
+    margin: 30px auto;
+
+}
+
+.about h1 {
+    text-align: center;
+    margin: 30px;
+}
+
+.sec {
+    border: 1px solid white;
+
+}
+
+.about p {
+    font-size: 1.5rem;
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.about .allicon {
+    /* border: 1px solid pink; */
+    width: 30%;
+    margin: auto;
+    display: flex;
+
+}
+
+.about .about-icon {
+    margin: 5px;
+    display: block;
+    width: 100%;
+    font-size: 50px;
+}
+
+.project {
+    /* border: 2px solid red; */
+    width: 90%;
+    height: auto;
+    margin: auto;
+}
+
+.project h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin: 30px;
+}
+
+.project .allpjc {
+    /* border: 1px solid white; */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-flow: wrap;
+    margin: 30px 0;
+}
+
+.project .allpjc .box {
+    /* border: 1px solid green; */
+    width: 45%;
+    margin:15px;
+    height: auto;
+   
+}
+
+.project .img {
+    width: 100%;
+}
+
+.project .prjtext {
+    text-align: center;
+    margin: 10px;
+}
+
+.prjtext h2 {
+    color: rgb(255, 255, 255);
+}
+
+.prjtext p {
+    font-size: 1.5rem;
+    color: rgb(142, 111, 174);
+
+}
+
+.project .todobtn {
+    padding: 8px 20px;
+    margin: 10px 0;
+    background-color: rgb(134, 134, 206);
+}
+
+.img:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+footer {
+    /* border: 1px solid red; */
+    width: 80%;
+    margin: auto;
+    padding-top: 30px;
+    height: auto;
+}
+
+footer h1 {
+    text-align: center;
+    font-size: 2rem;
+}
+
+footer p {
+    text-align: center;
+    font-size: 1.3rem;
+    color: rgb(132, 131, 210);
+    margin: 15px;
+}
+
+footer .section {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    /* border: 1px solid red; */
+    height: 40vh;
+}
+
+footer .text {
+    /* border: 1px solid blue; */
+    text-align: center;
+    margin: 20px;
+}
+
+footer .text h1 {
+    color: rgb(93, 93, 191);
+    font-size: 3rem;
+
+}
+
+/* responsive for 768px */
+
+@media (max-width:768px) {
+       header, nav {
+        position: static;  
+    }
+
+    ul {
+        flex-direction: column;
+    }
+
+    main  {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+    }
+    main .leftsection,
+main .rigthsection {
+   width: 100%;
+}
+ 
+.about{
+    height: auto;
+    align-items: center;
+
+}
+.about .allicon{
+    width: 100%;
+      font-size: 35px;
+    margin: auto;
+}
+.allpjc{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+.project .allpjc .box{
+    width: 100%;
+}
+.project .allpjc .box .prjtext{
+    font-size: 1.5rem;
+    text-align: center;
+}
+}
